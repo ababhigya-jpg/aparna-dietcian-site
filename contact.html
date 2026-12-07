@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Dt. Aparna Srivastava</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+           <a class="brand" href="index.html">
+    <img src="logo.png" alt="Dt. Aparna Srivastava logo" height="64">
+</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="plans.html">Plans</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Book a consultation</h1>
+                <p>Send an inquiry or call to book your slot</p>
+            </div>
+        </section>
+
+        <section>
+            <div class="container contact-grid">
+                <!-- Contact details -->
+                <article class="card">
+                    <h2>Contact details</h2>
+                    <ul class="details">
+                        <li>Phone: <a href="tel:+917387412228">7387412228</a></li>
+                        <li>Email: <a href="mailto:aparnaraj@gmail.com">aparnaraj@gmail.com</a></li>
+                        <li>Instagram: <a href="https://www.instagram.com/dt.aparna_/">@dt.aparna_</a></li>
+                        <li>Location: Lucknow, Uttar Pradesh (consultations are online on Google Meet)</li>
+                        <li>Hours: Monday to Friday, 9:30 AM to 4:00 PM. Slots must be booked in advance.</li>
+                    </ul>
+                </article>
+
+                <!-- Inquiry form -->
+                <article class="card">
+                    <h2>Send an inquiry</h2>
+                    <form class="contact-form" action="mailto:aparnaraj@gmail.com" method="post" enctype="text/plain">
+                        <label for="client-name">Your name</label>
+                        <input type="text" id="client-name" name="name" required minlength="2" maxlength="50">
+
+                        <label for="client-phone">Phone number (10 digits)</label>
+                        <input type="text" id="client-phone" name="phone" required minlength="10" maxlength="10">
+
+                        <label for="client-email">Email</label>
+                        <input type="email" id="client-email" name="email" required>
+
+                        <label for="client-message">Your message (for example, preferred day and time)</label>
+                        <input type="text" id="client-message" name="message" required minlength="10" maxlength="200">
+
+                        <button type="submit" class="button">Send inquiry</button>
+                    </form>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <p class="footer-title">Dt. Aparna Srivastava</p>
+                <p>Online dietician, Lucknow</p>
+            </div>
+            <div>
+                <p class="footer-title">Contact</p>
+                <p>Phone: <a href="tel:+917387412228">7387412228</a></p>
+                <p>Email: <a href="mailto:aparnaraj@gmail.com">aparnaraj@gmail.com</a></p>
+            </div>
+            <div>
+                <p class="footer-title">Follow and visit</p>
+                <p>Instagram: <a href="https://www.instagram.com/dt.aparna_/">@dt.aparna_</a></p>
+                <p>Mon to Fri, 9:30 AM to 4:00 PM</p>
+            </div>
+        </div>
+    </footer>
+
+    <a class="button callfloat" href="tel:+917387412228">Call us</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
